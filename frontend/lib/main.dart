@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
-import 'dashboard/dashboard.dart';
+import 'ui/dashboard/dashboard.dart';
 
 void main() {
   runApp(const MyApp());
