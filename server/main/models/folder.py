@@ -18,5 +18,10 @@ class Folder(models.Model):
         validators=[validate_color]
     )
 
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["user", "name"], name="unique_folder_per_user")
+        ]
+
     def __str__(self):
         return self.name
